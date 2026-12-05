@@ -1,0 +1,73 @@
+# Erfahrungen aus gelösten Tagen
+
+Diese Datei wächst mit jedem bestätigten Tag. Sie hält fest, wie der Rätselsteller verknüpft,
+und welche Fehler wir schon gemacht haben. Vor jedem neuen Tag lesen.
+
+## Das Ecken-Modell
+
+Jeder Bildbezug wird als Kette notiert, die Ecken werden gezählt.
+
+| Ecken | Muster | Beispiel |
+|---|---|---|
+| 0 | Motiv enthält das Wort direkt | Flugzeug → Flügel |
+| 1 | Motiv → Kompositum oder naheliegende Assoziation | Zeugnis → Armutszeugnis |
+| 2 | Motiv → Zwischenbegriff/Zuschreibung → feste Wendung | Trump → (Urteil über die Person) → geistige Armut |
+
+## Lehren
+
+1. **Zwei Bilder reichen für einen Kandidaten.** Das Lösungswort muss nicht in allen vier Wortfeldern stehen.
+   Kandidaten aus Paaren bilden, die übrigen Bilder danach gezielt prüfen.
+2. **Feste Wendungen vor Recherche.** Für ein noch unerklärtes Bild zuerst gängige Wendungen und Komposita
+   mit dem Kandidaten durchprobieren (geistige Armut, Armutszeugnis, Armutsgelübde) und fragen, welche auf das
+   Motiv passt. Am 4.12. war die recherchierte Schlagzeile zur Bildquelle die falsche Fährte; gemeint war die
+   Redewendung im übertragenen Sinn.
+3. **Wofür steht das Motiv?** Bei Personen nicht nur Beruf und Name, sondern Ruf, Klischee und spöttische
+   Zuschreibungen einbeziehen. Der Bezug kann eine Wertung des Rätselstellers sein.
+4. **Die Hinweiszeile ernst nehmen.** „leicht“ = direkte Bezüge (Art a/b). „nicht leicht“ = abstrakter Begriff
+   und Assoziationen (Art d). „zweimal um die Ecke“ / „teilweise nicht ganz leicht“ = mindestens ein Bild mit
+   zwei Ecken.
+5. **Das Weihnachtsbild bestätigt eher, als dass es findet.** Es hat oft den allgemeinsten Bezug (Krippe → Armut).
+6. **Fotoquellen sind Hinweise, keine Beweise.** Sie helfen beim Identifizieren eines Motivs. Ihre Reihenfolge
+   entspricht nicht zuverlässig der Reihenfolge der Bilder (1.12.).
+7. **Verben und Geräusche mitdenken.** „Klirren“ verbindet Kälte, Gläser, Scherben und Technik (Klirrfaktor).
+8. **Auf den Bildausschnitt achten.** Gezeigt wird oft genau das Teil, das das Wort trägt (Kotflügel, nicht „Auto“).
+
+## Bestätigte Lösungen 2026
+
+### 1.12. – Klirren (Hinweis: „…und los geht's!“)
+- Thermometer im Schnee → klirrende Kälte (1 Ecke)
+- Sektgläser beim Anstoßen → Gläser klirren (0)
+- Glasscherben → Scherben klirren (0)
+- Verstärker mit Pegelanzeige → Klirrfaktor (1)
+
+Status: Lösungswort bestätigt, Einzelbezüge sind unsere Herleitung.
+
+### 2.12. – Flügel (Hinweis: „leicht“)
+- Baustelle am Weißen Haus → abgerissener Ostflügel (1)
+- Oldtimer von vorne links → Kotflügel (0)
+- Segelflugzeug → Flugzeugflügel (0)
+- Engelsfigur auf der Bühne → Engelsflügel (0)
+
+Status: Lösungswort und Bezüge bestätigt.
+
+### 4.12. – Armut (Hinweis: „nicht leicht“)
+- Trump am Mikrofon → geistige Armut (2, übertragener Sinn – bestätigt)
+- Krippe mit Ochs und Esel → Geburt Jesu in Armut (1)
+- Schulzeugnis von 1916 → Armutszeugnis (1)
+- Franziskaner Weissbier → Franziskaner, Bettelorden, Armutsgelübde (2)
+
+Status: Lösungswort und Trump-Bezug bestätigt, übrige Bezüge sind unsere Herleitung.
+
+## Stil des Rätselstellers laut Auflösung 2025
+
+Quelle: https://berggasse.de/advent25/Aufloesung2025.jpg
+
+- Lösungswörter 2025: Abendrot, Fischer, Gericht, Base, Rosette, Stein, Hahn, Locke, Sepp, Stamm, Teig, Wein,
+  Sack, Knacken, Ausstechen, Fassung, Hoffnung, Kugel, Schiff, Licht, Film, Kristall, Kern, Frieden.
+  Diese Wörter kommen 2026 vermutlich nicht noch einmal vor.
+- Überwiegend kurze, alltägliche Substantive, die viele Komposita bilden; dazu einzelne Verben.
+- Personennamen als normales Wort gelesen: Hilary Hahn, Dr. Anja Licht, Johann Michael Fischer, Drafi Deutscher („Marmor, Stein …“).
+- Mehrdeutigkeit wird gesucht: Base (Verwandte / Chemie / Bundesamt), Gericht (Jüngstes / Linsen- / Verfassungs-).
+- Bibel, Kirche und Kunstgeschichte kommen regelmäßig vor (Menschenfischer, Stämme Israels, Sixtinische Kapelle).
+- Bairisch und Umgangssprache: Watschnsepp, Balkensepp, „Sepp, Depp, Hennadregg“.
+- Sprichwörter und Zitate: „Lasset alle Hoffnung fahren“, „des Pudels Kern“, „Friede, Freude, Eierkuchen“.

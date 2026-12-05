@@ -1,0 +1,41 @@
+{
+  "tag": 3,
+  "jahr": "2026",
+  "seite": "https://berggasse.de/advent26/103.html",
+  "hinweis": "3.12. - (nur) zweimal um die Ecke...",
+  "fotoquellen": [
+    "promiflash",
+    "ftpshop",
+    "curling.ca",
+    "heldsvitalhotel"
+  ],
+  "fotoquellen_anmerkung": "Reihenfolge der Quellen entspricht nicht zuverlässig der Reihenfolge der Bilder.",
+  "bilder": [
+    {
+      "id": "a",
+      "position": "oben links",
+      "datei": "bild_a.jpg",
+      "url": "https://berggasse.de/advent26/a03.jpg"
+    },
+    {
+      "id": "b",
+      "position": "oben rechts",
+      "datei": "bild_b.jpg",
+      "url": "https://berggasse.de/advent26/b03.jpg"
+    },
+    {
+      "id": "c",
+      "position": "unten links",
+      "datei": "bild_c.jpg",
+      "url": "https://berggasse.de/advent26/c03.jpg"
+    },
+    {
+      "id": "d",
+      "position": "unten rechts",
+      "datei": "bild_d.jpg",
+      "url": "https://berggasse.de/advent26/d03.jpg"
+    }
+  ],
+  "uebersicht": "uebersicht.png",
+  "abgerufen": "2026-12-05T17:40:50+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "tag": 1,
+  "jahr": "2026",
+  "seite": "https://berggasse.de/advent26/101.html",
+  "hinweis": "...und los geht's! Anleitung gelesen? Dann viel Glück!",
+  "fotoquellen": [
+    "adagio-hifi",
+    "wallpaper-cave",
+    "weather-com",
+    "istockfoto"
+  ],
+  "fotoquellen_anmerkung": "Reihenfolge der Quellen entspricht nicht zuverlässig der Reihenfolge der Bilder.",
+  "bilder": [
+    {
+      "id": "a",
+      "position": "oben links",
+      "datei": "bild_a.jpg",
+      "url": "https://berggasse.de/advent26/a01.jpg"
+    },
+    {
+      "id": "b",
+      "position": "oben rechts",
+      "datei": "bild_b.jpg",
+      "url": "https://berggasse.de/advent26/b01.jpg"
+    },
+    {
+      "id": "c",
+      "position": "unten links",
+      "datei": "bild_c.jpg",
+      "url": "https://berggasse.de/advent26/c01.jpg"
+    },
+    {
+      "id": "d",
+      "position": "unten rechts",
+      "datei": "bild_d.jpg",
+      "url": "https://berggasse.de/advent26/d01.jpg"
+    }
+  ],
+  "uebersicht": "uebersicht.png",
+  "abgerufen": "2026-12-05T17:40:46+00:00"
+}
