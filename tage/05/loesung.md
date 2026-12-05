@@ -2,11 +2,11 @@
 
 Hinweis des Tages: „5.12. - teilweise nicht ganz leicht“
 Status: Vorschlag, noch nicht bestätigt.
-Wahrscheinlichkeit Lösungswort: ca. 80 %
+Wahrscheinlichkeit Lösungswort: ca. 85 %
 
 | Bild | Was zu sehen ist | Herleitung zum Lösungswort | Art | Ecken | Wahrscheinlichkeit |
 |---|---|---|---|---|---|
-| 1 – oben links | Dunkle, rotbraune Kugeln auf weißem Papier, am Rand ein schwarzer und ein brauner Brocken: Eisenerzpellets mit Koks und Kalkstein (Hochofen-Möller) | gesinterte Pellets → beim Sintern wird Feinerz zusammengebacken → backen | d | 2 | 45 % |
+| 1 – oben links | Dunkle, rotbraune Kugeln auf weißem Papier, am Rand ein schwarzer und ein brauner Brocken: Eisenerzpellets mit Koks und Kalkstein (Hochofen-Möller) | Eisenerzpellets → das „Backen“ von Eisenerz heißt in der Metallurgie Sintern oder Pelletieren → backen | e | 2 | 70 % |
 | 2 – oben rechts | Haufen Weihnachtsplätzchen, im Fokus zwei Sterne mit roter Marmelade (Spitzbuben) | Plätzchen backen, Weihnachtsbäckerei | a | 0 | 95 % |
 | 3 – unten links | Sandkuchen in Gugelhupfform im Sandkasten, daneben Förmchen | Sandkuchen backen, „Backe, backe Kuchen“ | a | 0 | 90 % |
 | 4 – unten rechts | Geöffnete Trommelbremse, Hände arbeiten an den halbrunden Bremsbacken | Bremsbacken (die Backen der Bremse) | b | 0 | 95 % |
@@ -16,11 +16,11 @@ Die Prozentwerte je Bild sind Schätzungen dafür, dass der Rätselsteller genau
 
 ## Wie das Lösungswort gefunden wurde
 
-Plätzchen und Sandkuchen liefern beide das Verb „backen“. Das Bremsbild zeigt nicht das Auto, sondern gezielt die freigelegten Bremsbacken – dasselbe Muster wie „Schleifen“ in der Anleitung (Verb und gleichlautender Plural). Damit stand der Kandidat nach drei Bildern. Das Kugelbild wurde danach über die Quellenangabe identifiziert: Wikimedia-Commons-Datei „Blast furnace ingredients“ von Glasbruch2007 (Koks, gesinterte Eisenerzpellets, Kalkstein), eingebunden im Wikipedia-Artikel „Möller“. Der Bezug zu „backen“ läuft über das Sintern, bei dem das Erz zusammengebacken wird.
+Plätzchen und Sandkuchen liefern beide das Verb „backen“. Das Bremsbild zeigt nicht das Auto, sondern gezielt die freigelegten Bremsbacken – dasselbe Muster wie „Schleifen“ in der Anleitung (Verb und gleichlautender Plural). Damit stand der Kandidat nach drei Bildern. Das Kugelbild wurde danach über die Quellenangabe identifiziert: Wikimedia-Commons-Datei „Blast furnace ingredients“ von Glasbruch2007 (Koks, gesinterte Eisenerzpellets, Kalkstein), eingebunden im Wikipedia-Artikel „Möller“. Der Bezug zu „backen“: Das „Backen“ von Eisenerz nennt man in der Metallurgie Sintern oder Pelletieren (Formulierung des Nutzers).
 
 ## Abgabetext
 
-Backen: Bild 1 – Eisenerzpellets für den Hochofen, gesintert = zusammengebacken; Bild 2 – Plätzchen backen; Bild 3 – Sandkuchen backen („Backe, backe Kuchen“); Bild 4 – Bremsbacken der Trommelbremse.
+Backen: Bild 1 – Eisenerzpellets: das „Backen“ von Eisenerz nennt man Sintern bzw. Pelletieren; Bild 2 – Plätzchen backen; Bild 3 – Sandkuchen backen („Backe, backe Kuchen“); Bild 4 – Bremsbacken der Trommelbremse.
 
 ## Verworfene Kandidaten
 
@@ -32,6 +32,6 @@ Backen: Bild 1 – Eisenerzpellets für den Hochofen, gesintert = zusammengeback
 
 ## Offene Punkte
 
-- Bild oben links ist die Schwachstelle: Der Bildausschnitt wurde nicht gegen das Wikipedia-Original verglichen, und der vom Rätselsteller gemeinte Bezug ist offen. Alternativen: „Koks aus Backkohle“ oder „Hochofen → Ofen → backen“.
+- Bild oben links bleibt der unsicherste Bezug: Der Bildausschnitt wurde nicht gegen das Wikipedia-Original verglichen, und der Rätselsteller hat den Bezug nicht bestätigt. Der Nutzer hält „Sintern/Pelletieren = Backen von Eisenerz“ für den passenden Bezug.
 - Beleg für „zusammengebacken“ beim Sintern: Broschüre „Vom Erz zum Stahl – Sinteranlage“ der Hüttenwerke Krupp Mannesmann.
-- Die 80 % für das Lösungswort stützen sich auf drei direkte Bezüge; der vierte allein würde das Wort nicht tragen.
+- Die 85 % für das Lösungswort stützen sich auf drei direkte Bezüge; der vierte allein würde das Wort nicht tragen.
