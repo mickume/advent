@@ -191,11 +191,19 @@ bricht ab.
 Nur Bilder und Metadaten abrufen:
 
 ```
-python3 tools/fetch_day.py 6
+.venv/bin/python tools/fetch_day.py 6
 ```
 
-Voraussetzungen: Python 3.9 oder neuer und Netzzugriff auf `berggasse.de`. Für die 2x2-Übersicht der Bilder wird
-Pillow verwendet; ohne Pillow entfällt nur die Übersicht.
+Voraussetzungen: Python 3.9 oder neuer und Netzzugriff auf `berggasse.de`. Die Abhängigkeiten stehen in
+`requirements.txt` und werden mit [uv](https://docs.astral.sh/uv/) in ein Virtual Environment installiert:
+
+```
+uv venv
+uv pip install -r requirements.txt
+```
+
+Pillow erzeugt die 2x2-Übersicht der Bilder, certifi liefert aktuelle CA-Zertifikate für den Abruf. Das Skript
+läuft auch ohne beide; dann entfällt die Übersicht, und es gilt das CA-Bündel des Systems.
 
 ## Dateien
 
