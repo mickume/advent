@@ -1,0 +1,41 @@
+{
+  "tag": 5,
+  "jahr": "2026",
+  "seite": "https://berggasse.de/advent26/105.html",
+  "hinweis": "5.12. - teilweise nicht ganz leicht",
+  "fotoquellen": [
+    "von-glasbruch/wikipedia",
+    "marktkauf",
+    "kinderkuecheundso",
+    "oldtimertv"
+  ],
+  "fotoquellen_anmerkung": "Reihenfolge der Quellen entspricht nicht zuverlässig der Reihenfolge der Bilder.",
+  "bilder": [
+    {
+      "id": "a",
+      "position": "oben links",
+      "datei": "bild_a.jpg",
+      "url": "https://berggasse.de/advent26/a05.jpg"
+    },
+    {
+      "id": "b",
+      "position": "oben rechts",
+      "datei": "bild_b.jpg",
+      "url": "https://berggasse.de/advent26/b05.jpg"
+    },
+    {
+      "id": "c",
+      "position": "unten links",
+      "datei": "bild_c.jpg",
+      "url": "https://berggasse.de/advent26/c05.jpg"
+    },
+    {
+      "id": "d",
+      "position": "unten rechts",
+      "datei": "bild_d.jpg",
+      "url": "https://berggasse.de/advent26/d05.jpg"
+    }
+  ],
+  "uebersicht": "uebersicht.png",
+  "abgerufen": "2026-12-05T17:40:54+00:00"
+}

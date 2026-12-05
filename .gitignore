@@ -1,0 +1,4 @@
+# Heruntergeladene Rätselbilder sind fremde Fotos und werden nicht eingecheckt.
+tage/*/bild_*.jpg
+tage/*/uebersicht.png
+__pycache__/
