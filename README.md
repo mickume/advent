@@ -1,158 +1,212 @@
 # advent
 
-Ein KI-Agent, der das tägliche Bilderrätsel im
+Ein LLM-Agent, der das tägliche Bilderrätsel im
 [Berggassen-Adventskalender](https://berggasse.de/123101.html) löst: vier Bilder, ein verbindender Begriff.
 Er liefert das Lösungswort und für jedes Bild die Herleitung mit einer geschätzten Wahrscheinlichkeit.
 
-Diese Seite erklärt, wie der Agent aufgebaut ist. Programmierkenntnisse sind dafür nicht nötig.
+Diese Seite beschreibt Architektur und Funktionsweise. Programmierkenntnisse werden nicht vorausgesetzt,
+die Fachbegriffe werden beim ersten Auftreten erklärt und danach unverändert verwendet.
 
-## Die Kurzfassung
+## Architektur im Überblick
 
-Der Agent arbeitet wie ein kleines Planungsbüro: Ein Projektleiter bekommt den Auftrag, holt die Unterlagen,
-lässt vier Fachleute unabhängig voneinander je ein Bild begutachten, führt die Gutachten zusammen und prüft das
-Ergebnis gegen. Dabei hält er sich an eine schriftliche Arbeitsanweisung und an ein Erfahrungsheft, das nach
-jedem Tag ergänzt wird.
+Das System besteht aus fünf Teilen:
 
-Fast alles davon ist gewöhnlicher Text in Dateien, die jeder lesen und ändern kann. Programmcode im engeren Sinn
-ist nur das kleine Werkzeug, das die Bilder herunterlädt.
+| Baustein | Was es ist | Wo es liegt |
+|---|---|---|
+| LLM | das Modell, das Text und Bilder verarbeitet (hier Claude) | extern, über Claude Code |
+| Skill | Prompt mit dem Lösungsverfahren, aufgerufen als `/advent` | `.claude/skills/advent/SKILL.md` |
+| Subagent | isolierte LLM-Instanz für die Analyse eines einzelnen Bildes | `.claude/agents/bild-analyst.md` |
+| Tool | deterministisches Script für den Download | `tools/fetch_day.py` |
+| Wissensbasis | Regeln und Lessons Learned als Textdateien | `wissen/` |
 
-## Die Bausteine
-
-### Das Sprachmodell
-
-Im Kern arbeitet ein Sprachmodell (hier: Claude). Das ist ein Programm, das Text und Bilder versteht und Text
-schreibt. Es bringt breites Allgemeinwissen mit, kennt aber weder dieses Rätsel noch dessen Eigenheiten.
-Wichtig für alles Weitere: Das Modell merkt sich von einem Tag zum nächsten nichts. Jede Sitzung beginnt bei null.
-Was es über das Rätsel wissen soll, muss in Dateien stehen, die es zu Beginn liest.
-
-### Der Agent
-
-Ein Sprachmodell allein kann nur antworten. Ein „Agent“ ist ein Sprachmodell, das zusätzlich Werkzeuge benutzen
-darf: Dateien lesen und schreiben, Programme starten, im Internet suchen. Er entscheidet selbst, welchen Schritt
-er als Nächstes macht, sieht sich das Ergebnis an und macht weiter, bis die Aufgabe erledigt ist.
-
-### Der Skill: die Arbeitsanweisung
-
-Ein „Skill“ ist eine Textdatei mit einer Schritt-für-Schritt-Anleitung für eine bestimmte Aufgabe –
-vergleichbar mit einer Verfahrensanweisung oder einer Checkliste. Tippt man `/advent 6`, lädt der Agent die
-Datei [`.claude/skills/advent/SKILL.md`](.claude/skills/advent/SKILL.md) und arbeitet sie ab.
-
-Darin steht zum Beispiel, dass er mindestens drei verschiedene Lösungswörter prüfen muss, bevor er sich
-festlegt, und in welcher Form das Ergebnis aufzuschreiben ist. Wer das Vorgehen ändern will, ändert diesen Text.
-
-### Die Subagenten: unabhängige Gutachter
-
-Ein „Subagent“ ist ein zweiter, eigenständiger Agent, den der Hauptagent für eine Teilaufgabe startet.
-Er weiß nur, was man ihm mitgibt, erledigt seine Aufgabe und liefert einen Bericht zurück.
-
-Hier gibt es einen Subagenten-Typ, den Bildanalysten. Seine Rollenbeschreibung steht in
-[`.claude/agents/bild-analyst.md`](.claude/agents/bild-analyst.md). Für jedes der vier Bilder wird einer
-gestartet, alle vier arbeiten gleichzeitig. Jeder sieht nur sein eigenes Bild.
-
-Der Grund für diese Trennung: Wer alle vier Bilder zugleich sieht, legt sich schnell auf eine Idee fest und
-deutet danach jedes Bild in diese Richtung. Die Bildanalysten sollen deshalb gar nicht raten, sondern nur
-beschreiben und sammeln: Was ist zu sehen? Wer oder was ist das genau? Welche Wörter hängen daran –
-Einzelteile, Tätigkeiten, zusammengesetzte Wörter, Redewendungen, Spitznamen?
-
-### Das Werkzeug: der Abruf
-
-[`tools/fetch_day.py`](tools/fetch_day.py) ist ein herkömmliches kleines Programm. Es lädt die vier Bilder
-eines Tages herunter und liest von der Rätselseite die Hinweiszeile (z.B. „nicht leicht“) und die Fotoquellen ab.
-Solche festen, immer gleichen Arbeitsschritte erledigt ein Programm zuverlässiger als ein Sprachmodell.
-Das Modell kommt dort zum Einsatz, wo Urteilsvermögen gefragt ist.
-
-### Die Wissensbasis: Regelwerk und Erfahrungsheft
-
-Im Ordner `wissen/` liegen zwei Textdateien, die der Agent vor jedem Rätsel liest:
-
-- [`wissen/anleitung.md`](wissen/anleitung.md) fasst die offiziellen Spielregeln zusammen, vor allem die sieben
-  Arten, wie der Rätselsteller ein Bild mit dem Lösungswort verknüpft (direkt sichtbar, Teil eines
-  zusammengesetzten Wortes, Redewendung, Markenname und so weiter).
-- [`wissen/erfahrungen.md`](wissen/erfahrungen.md) ist das Erfahrungsheft. Darin stehen die bestätigten Lösungen
-  der bisherigen Tage und die Lehren daraus.
-
-So „lernt“ der Agent: nicht, indem das Sprachmodell verändert wird, sondern indem jemand nach jedem Tag
-aufschreibt, was richtig war und wo er danebenlag. Ein Beispiel: Am 4.12. vermutete der Agent beim Trump-Bild
-eine aktuelle Schlagzeile. Gemeint war die Redewendung „geistige Armut“. Seitdem steht im Erfahrungsheft:
-erst feste Redewendungen durchprobieren, dann recherchieren.
-
-## Der Ablauf an einem Tag
+Bis auf das Script ist alles davon natürlichsprachlicher Text. Das Verhalten des Agenten wird also überwiegend
+durch Prompts festgelegt und nicht durch Code.
 
 ```mermaid
 flowchart TD
-    A["Aufruf: /advent 6"] --> B["Abruf-Programm lädt 4 Bilder,<br/>Hinweiszeile und Fotoquellen"]
-    B --> C1["Bildanalyst<br/>Bild 1"]
-    B --> C2["Bildanalyst<br/>Bild 2"]
-    B --> C3["Bildanalyst<br/>Bild 3"]
-    B --> C4["Bildanalyst<br/>Bild 4"]
-    C1 --> D["Hauptagent sucht<br/>gemeinsame Wörter"]
+    A["/advent 6"] --> S["Skill wird in den Context geladen"]
+    S --> B["Tool Call: fetch_day.py<br/>4 Bilder, Hinweiszeile, Fotoquellen"]
+    B --> C1["Subagent<br/>Bild 1"]
+    B --> C2["Subagent<br/>Bild 2"]
+    B --> C3["Subagent<br/>Bild 3"]
+    B --> C4["Subagent<br/>Bild 4"]
+    C1 --> D["Main Agent:<br/>Kandidaten bilden"]
     C2 --> D
     C3 --> D
     C4 --> D
-    W[("Wissensbasis:<br/>Regeln und Erfahrungen")] --> D
-    D --> E["Prüfung je Bild<br/>und Gegenprüfung"]
-    E --> F["Ergebnis:<br/>tage/06/loesung.md"]
-    F --> G["Mensch bestätigt<br/>oder korrigiert"]
+    W[("Wissensbasis")] --> D
+    D --> E["Prüfung je Bild,<br/>Gegenprüfung, Web Search"]
+    E --> F["tage/06/loesung.md"]
+    F --> G["Feedback: bestätigt<br/>oder korrigiert"]
     G --> W
 ```
 
-1. **Abrufen.** Das Programm holt Bilder, Hinweiszeile und Fotoquellen.
-2. **Vier Gutachten.** Jeder Bildanalyst beschreibt sein Bild und liefert eine lange Wortliste.
-3. **Kandidaten suchen.** Der Hauptagent sucht Wörter, die in mehreren Listen vorkommen. Oft führen schon zwei
-   Bilder zum Kandidaten.
-4. **Prüfen.** Für jeden Kandidaten schreibt er je Bild die Herleitung als Kette auf und zählt die „Ecken“:
-   Flugzeug → Flügel ist direkt, Trump → geistige Armut geht um zwei Ecken. Je mehr Ecken, desto unsicherer.
-5. **Gegenprüfen.** Er versucht, seinen Favoriten zu widerlegen: Gibt es ein Wort, das mehr Bilder einfacher erklärt?
-6. **Aufschreiben.** Das Ergebnis landet in `tage/TT/loesung.md`.
-7. **Rückmeldung.** Ein Mensch bestätigt oder korrigiert; das Erfahrungsheft wird ergänzt.
+## Grundlagen
 
-## Was im Ergebnis steht
+### LLM und Context Window
+
+Ein Large Language Model (LLM) erzeugt Text, indem es aus dem bisher vorliegenden Text – dem Context – die
+wahrscheinlichste Fortsetzung berechnet. Der Context ist der gesamte Input eines Durchlaufs: Anweisungen,
+Dateiinhalte, Bilder, bisheriger Gesprächsverlauf. Er ist in der Größe begrenzt (Context Window).
+
+Daraus folgen drei Eigenschaften, die die Architektur bestimmen:
+
+- **Kein Gedächtnis zwischen Sessions.** Die Gewichte des Modells sind fix; es wird durch die Benutzung nicht
+  trainiert. Was das Modell über dieses Rätsel wissen soll, muss bei jedem Lauf im Context stehen.
+- **Alles im Context beeinflusst den Output.** Ein LLM kann Informationen nicht „ausblenden“. Wer es vor Anchoring
+  schützen will, muss ihm die Information vorenthalten.
+- **Der Output ist nicht deterministisch.** Derselbe Input kann zu unterschiedlichen Ergebnissen führen, und das
+  Modell kann falsche Aussagen plausibel formulieren (Hallucination).
+
+### Agent und Tool Use
+
+Ein LLM allein produziert nur Text. Ein Agent ist ein LLM in einer Schleife (Agent Loop) mit Zugriff auf Tools:
+Das Modell gibt statt einer Antwort einen strukturierten Tool Call aus, etwa „führe dieses Script aus“ oder
+„lies diese Datei“. Die Laufzeitumgebung – hier [Claude Code](https://claude.com/claude-code) – führt den Call aus
+und schreibt das Ergebnis zurück in den Context. Das Modell entscheidet dann über den nächsten Schritt. Die
+Schleife endet, wenn das Modell die Aufgabe für erledigt hält.
+
+Der Agent in diesem Projekt verwendet fünf Tools: Dateien lesen (auch Bilder), Dateien schreiben,
+Shell-Kommandos ausführen, Web Search und das Starten von Subagents.
+
+## Die Bausteine im Einzelnen
+
+### Skill
+
+Ein Skill ist ein wiederverwendbarer Prompt in einer Markdown-Datei. Er besteht aus einem kurzen Header
+(Name, Beschreibung) und dem eigentlichen Verfahren. Beim Aufruf `/advent 6` lädt Claude Code den Text von
+[`SKILL.md`](.claude/skills/advent/SKILL.md) in den Context; der Agent arbeitet ihn dann ab.
+
+Der Skill legt das Lösungsverfahren fest, unter anderem:
+
+- die Reihenfolge der Schritte und welche Tools wann verwendet werden,
+- dass mindestens drei Kandidaten gebildet werden, bevor einer bevorzugt wird,
+- die Kriterien, nach denen ein Bezug als stark, mittel oder schwach gilt,
+- eine Gegenprüfung, in der der Agent seinen Favoriten zu widerlegen versucht,
+- das Format der Ergebnisdatei.
+
+Ein Skill ist eine Anweisung an ein LLM und kein Programm: Er wird interpretiert, nicht exakt ausgeführt.
+Präzise Formulierungen und konkrete Kriterien erhöhen die Zuverlässigkeit, erzwingen sie aber nicht.
+
+### Subagents
+
+Ein Subagent ist eine eigene Agent-Instanz, die der Main Agent per Tool Call startet. Entscheidend ist die
+Isolation: Der Subagent hat ein eigenes, leeres Context Window. Er sieht nur seinen System Prompt und den
+Auftrag, den der Main Agent ihm mitgibt. Zurück an den Main Agent geht ausschließlich sein Abschlussbericht.
+
+Definiert ist er in [`bild-analyst.md`](.claude/agents/bild-analyst.md): Der Header beschränkt ihn auf die Tools
+Read und Web Search, der Rest der Datei ist sein System Prompt.
+
+Für jedes der vier Bilder wird ein Subagent gestartet, alle vier laufen parallel. Jeder bekommt nur den Pfad zu
+seinem Bild, die Hinweiszeile und die Fotoquellen. Das hat zwei Gründe:
+
+- **Kein Anchoring.** Ein Modell, das alle vier Bilder zugleich sieht, legt sich früh auf eine Hypothese fest
+  und interpretiert die übrigen Bilder in deren Richtung. Die Subagents sollen deshalb keine Lösung raten,
+  sondern beschreiben, identifizieren und ein breites Wortfeld liefern: Einzelteile, Tätigkeiten, Komposita,
+  Eigennamen, Redewendungen, Symbolik.
+- **Kleiner Context beim Main Agent.** Die Detailarbeit an einem Bild (einschließlich Web Search zur
+  Identifikation) bleibt im Context des Subagents. Der Main Agent erhält nur vier kompakte Berichte.
+
+### Tool: `fetch_day.py`
+
+Der Download ist als herkömmliches Python-Script umgesetzt. Es lädt die Tagesseite, extrahiert Hinweiszeile
+(z.B. „nicht leicht“) und Fotoquellen, speichert die vier Bilder und schreibt die Metadaten nach
+`tage/TT/meta.json`. Ist das Türchen noch nicht geöffnet, bricht es mit einem definierten Exit Code ab.
+
+Die Aufteilung folgt einer einfachen Regel: Was sich exakt spezifizieren lässt, wird als Code umgesetzt, weil
+Code deterministisch und prüfbar ist. Das LLM wird nur dort eingesetzt, wo Interpretation nötig ist.
+
+### Wissensbasis
+
+Weil das LLM zwischen Sessions nichts behält, liegt das projektspezifische Wissen in zwei Dateien, die der
+Skill zu Beginn jedes Laufs in den Context lädt:
+
+- [`wissen/anleitung.md`](wissen/anleitung.md): die offiziellen Regeln, vor allem die sieben Verknüpfungsarten
+  a–g des Rätselstellers (direkt sichtbar, Wortbestandteil, gemeinsame Ergänzung, Assoziation, Synonym,
+  Marken- oder Spitzname, Sprichwort).
+- [`wissen/erfahrungen.md`](wissen/erfahrungen.md): die Lessons Learned, die bestätigten Lösungen mit ihren
+  Herleitungen und eine Auswertung der Auflösung des Vorjahres.
+
+Das „Lernen“ des Systems ist damit In-Context Learning: Es wird kein Modell trainiert. Stattdessen wächst der
+Text, den das Modell vor jeder Aufgabe liest. Bestätigte Lösungen wirken als Few-Shot Examples für den Stil
+des Rätselstellers, die Lessons Learned als zusätzliche Regeln.
+
+Ein Beispiel für den Feedback Loop: Am 4.12. erklärte der Agent das Trump-Bild über eine recherchierte
+Schlagzeile. Gemeint war die Redewendung „geistige Armut“. Daraus wurde die Regel, für ein unerklärtes Bild
+zuerst feste Wendungen mit dem Kandidaten durchzuprobieren und erst danach zu recherchieren. Diese Regel steht
+seitdem in `erfahrungen.md` und gilt für alle folgenden Tage.
+
+Die Wissensbasis ist versioniert (Git). Jede Änderung am Verfahren oder an den Regeln ist damit nachvollziehbar
+und rückgängig zu machen.
+
+## Ablauf eines Laufs
+
+1. **Fetch.** Tool Call auf `fetch_day.py`; Ergebnis sind vier Bilder und `meta.json`.
+2. **Blinde Bildanalyse.** Vier Subagents parallel, je ein Bild, je ein Bericht.
+3. **Kandidaten bilden.** Der Main Agent sucht Überschneidungen zwischen den Wortfeldern. Zwei Bilder reichen
+   für einen Kandidaten; das Lösungswort muss nicht in allen vier Wortfeldern vorkommen.
+4. **Prüfung je Bild.** Für jeden Kandidaten wird je Bild die Herleitung als Kette notiert, mit Verknüpfungsart
+   und Anzahl der „Ecken“: Flugzeug → Flügel ist direkt (0), Zeugnis → Armutszeugnis eine Ecke,
+   Trump → Zuschreibung → geistige Armut zwei Ecken. Mehr als zwei Ecken gelten als Warnsignal.
+5. **Gegenprüfung.** Gibt es ein Wort, das mehr Bilder mit weniger Ecken erklärt? Stimmen die
+   Tatsachenbehauptungen? Bei Bedarf Web Search.
+6. **Output.** `tage/TT/loesung.md`.
+7. **Feedback.** Ein Mensch bestätigt oder korrigiert; die Wissensbasis wird ergänzt.
+
+## Output
 
 Jede Lösungsdatei (Beispiel: [`tage/05/loesung.md`](tage/05/loesung.md)) enthält:
 
-- das Lösungswort mit einer geschätzten Wahrscheinlichkeit,
-- je Bild: was zu sehen ist, die Herleitung zum Lösungswort und eine Wahrscheinlichkeit für diesen Bezug,
-- wie der Agent auf das Wort gekommen ist,
-- einen fertigen Text für die Abgabe,
-- die verworfenen Kandidaten und die offenen Punkte.
+- das Lösungswort mit geschätzter Wahrscheinlichkeit,
+- je Bild: Motiv, Herleitung, Verknüpfungsart, Anzahl der Ecken, Wahrscheinlichkeit für diesen Bezug,
+- den Weg zum Lösungswort (welche Bilder den Kandidaten geliefert, welche ihn bestätigt haben),
+- einen abgabefertigen Text,
+- verworfene Kandidaten und offene Punkte.
 
-## Was der Agent nicht kann
+## Grenzen
 
-- **Die Prozentzahlen sind Schätzungen**, keine gemessenen Werte. Sie zeigen, wo der Agent selbst unsicher ist.
-- **Er kann sich irren und dabei überzeugend klingen.** Besonders bei Bezügen um zwei Ecken und bei Motiven, die
-  er nicht sicher erkennt. Deshalb weist jede Lösung ihre schwächste Stelle aus.
-- **Er lernt nur, was aufgeschrieben wird.** Ohne Rückmeldung macht er denselben Fehler wieder.
-- **Die Abgabe bleibt Handarbeit.** Der Agent schlägt vor; eingereicht wird von einem Menschen.
+- **Die Wahrscheinlichkeiten sind nicht kalibriert.** Es sind Selbsteinschätzungen des Modells nach den im Skill
+  vorgegebenen Richtwerten, keine statistisch ermittelten Werte. Sie taugen als Rangfolge („welcher Bezug ist der
+  schwächste?“), nicht als exakte Größe.
+- **Hallucination.** Das Modell kann ein Motiv falsch identifizieren oder einen Bezug konstruieren und beides
+  überzeugend begründen. Gegenprüfung und Web Search senken das Risiko, beseitigen es aber nicht.
+- **Keine Reverse Image Search.** Die Identifikation eines Motivs stützt sich auf die Bilderkennung des Modells,
+  die Fotoquellen und textbasierte Web Search.
+- **Kein Lernen ohne Feedback.** Was nicht in der Wissensbasis steht, existiert für den nächsten Lauf nicht.
+- **Bisher nicht systematisch evaluiert.** Die Rätsel des Vorjahres samt Auflösung wären als Testdatensatz
+  geeignet; dieser Test steht noch aus.
+- **Human in the Loop.** Der Agent liefert einen Vorschlag. Prüfung und Abgabe liegen beim Menschen.
 
 ## Benutzung
 
-In [Claude Code](https://claude.com/claude-code), im Ordner dieses Projekts:
+In Claude Code, im Verzeichnis dieses Repositories:
 
 ```
 /advent 6
 ```
 
-Ohne Zahl wird der heutige Tag genommen. Ist das Türchen noch nicht geöffnet, meldet der Agent das und hört auf.
+Ohne Argument wird der heutige Tag verwendet. Ist das Türchen noch nicht geöffnet, meldet der Agent das und
+bricht ab.
 
-Nur Bilder und Hinweise abrufen, ohne zu lösen:
+Nur Bilder und Metadaten abrufen:
 
 ```
 python3 tools/fetch_day.py 6
 ```
 
-Voraussetzungen: Python 3.9 oder neuer und Netzzugriff auf `berggasse.de`. Für die Vier-Bilder-Übersicht wird
-die Bibliothek Pillow verwendet; ohne sie entfällt nur die Übersicht.
+Voraussetzungen: Python 3.9 oder neuer und Netzzugriff auf `berggasse.de`. Für die 2x2-Übersicht der Bilder wird
+Pillow verwendet; ohne Pillow entfällt nur die Übersicht.
 
-## Dateien im Überblick
+## Dateien
 
 | Pfad | Inhalt |
 |---|---|
-| `.claude/skills/advent/SKILL.md` | Arbeitsanweisung für den Hauptagenten (`/advent`) |
-| `.claude/agents/bild-analyst.md` | Rollenbeschreibung des Bildanalysten |
-| `tools/fetch_day.py` | Abruf-Programm für Bilder, Hinweiszeile und Fotoquellen |
-| `wissen/anleitung.md` | Spielregeln und Verknüpfungsarten |
-| `wissen/erfahrungen.md` | Erfahrungsheft mit bestätigten Lösungen und Lehren |
-| `tage/TT/meta.json` | abgerufene Angaben zum Tag |
+| `.claude/skills/advent/SKILL.md` | Skill: Lösungsverfahren für den Main Agent |
+| `.claude/agents/bild-analyst.md` | Subagent-Definition: System Prompt und erlaubte Tools |
+| `tools/fetch_day.py` | Fetch-Script für Bilder, Hinweiszeile und Fotoquellen |
+| `wissen/anleitung.md` | Regeln und Verknüpfungsarten |
+| `wissen/erfahrungen.md` | Lessons Learned und bestätigte Lösungen |
+| `tage/TT/meta.json` | Metadaten des Tages |
 | `tage/TT/loesung.md` | Lösung mit Herleitung je Bild |
 
-Die Rätselbilder selbst sind fremde Fotos und werden nicht im Projekt gespeichert.
+Die Rätselbilder selbst sind fremde Fotos und werden nicht eingecheckt.
