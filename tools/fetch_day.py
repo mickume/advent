@@ -15,9 +15,12 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import html
+import http.client
 import json
 import re
+import ssl
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -27,10 +30,31 @@ POSITIONEN = ["oben links", "oben rechts", "unten links", "unten rechts"]
 AGENT = "advent-raetsel-abruf/1.0"
 
 
+VERSUCHE = 5
+
+
+def tls_kontext() -> ssl.SSLContext:
+    """CA-Bündel von certifi, falls installiert – das des Systems ist teils veraltet."""
+    try:
+        import certifi
+    except ImportError:
+        return ssl.create_default_context()
+    return ssl.create_default_context(cafile=certifi.where())
+
+
 def hole(url: str) -> bytes:
     anfrage = urllib.request.Request(url, headers={"User-Agent": AGENT})
-    with urllib.request.urlopen(anfrage, timeout=30) as antwort:
-        return antwort.read()
+    kontext = tls_kontext()
+    for versuch in range(1, VERSUCHE + 1):
+        try:
+            with urllib.request.urlopen(anfrage, timeout=30, context=kontext) as antwort:
+                return antwort.read()
+        except http.client.IncompleteRead:
+            # Der Server bricht Bilder gelegentlich mittendrin ab.
+            if versuch == VERSUCHE:
+                raise
+            time.sleep(1)
+    raise AssertionError("unerreichbar")
 
 
 def text_aus_html(fragment: str) -> str:
