@@ -67,20 +67,25 @@ Bleibt ein Bild schwach, das offen sagen und nicht schönreden.
 
 ## 6. Ergebnis schreiben
 
-Schreibe `tage/<TT>/loesung.md` nach diesem Muster:
+Der Nutzer braucht für jede Lösung die Herleitung je Bild und eine Wahrscheinlichkeit.
+Schreibe `tage/<TT>/loesung.md` nach diesem Muster (Beispiele: `tage/03/loesung.md`, `tage/05/loesung.md`):
 
 ```markdown
 # <T>.12.2026 – <Lösungswort>
 
-Hinweis des Tages: „…“ · Fotoquellen: …
-Sicherheit insgesamt: hoch / mittel / niedrig
+Hinweis des Tages: „…“
+Status: Vorschlag, noch nicht bestätigt.
+Wahrscheinlichkeit Lösungswort: ca. NN %
 
-| Bild | Motiv | Kette zum Lösungswort | Art | Ecken | Stärke |
+| Bild | Was zu sehen ist | Herleitung zum Lösungswort | Art | Ecken | Wahrscheinlichkeit |
 |---|---|---|---|---|---|
-| oben links | … | … | b | 0 | stark |
-| oben rechts | … | … | … | … | … |
-| unten links | … | … | … | … | … |
-| unten rechts | … | … | … | … | … |
+| 1 – oben links | … | Motiv → (Zwischenschritt) → Wendung mit dem Lösungswort | b | 0 | NN % |
+| 2 – oben rechts | … | … | … | … | … |
+| 3 – unten links | … | … | … | … | … |
+| 4 – unten rechts | … | … | … | … | … |
+
+## Wie das Lösungswort gefunden wurde
+Welche Bilder den Kandidaten geliefert haben, welche ihn bestätigt haben, und welches erst mit dem Kandidaten verständlich wurde.
 
 ## Abgabetext
 <Lösungswort>: Bild 1 – …; Bild 2 – …; Bild 3 – …; Bild 4 – …
@@ -92,11 +97,20 @@ Sicherheit insgesamt: hoch / mittel / niedrig
 - was unsicher ist und was ein Mensch klären könnte
 ```
 
-Die Bildnummern im Abgabetext folgen der Leserichtung: 1 oben links, 2 oben rechts, 3 unten links, 4 unten rechts.
+Zu den Wahrscheinlichkeiten:
+
+- **Lösungswort:** Schätzung, dass genau dieses Wort gemeint ist. Richtwerte: vier starke Bezüge ≈ 90 % und mehr,
+  drei starke und ein mittlerer ≈ 75–85 %, zwei starke ≈ 40–60 %, darunter ist es nur ein Kandidat.
+  Gibt es einen ernsthaften zweiten Kandidaten, diesen mit eigener Prozentzahl nennen.
+- **Je Bild:** Schätzung, dass der Rätselsteller genau diesen Bezug gemeint hat oder ihn anerkennt – unter der
+  Annahme, dass das Lösungswort stimmt. Direkte Bezüge (0 Ecken) 90–95 %, eine Ecke 80–90 %, zwei Ecken selten über 60 %.
+- Es sind Schätzungen, keine gemessenen Werte. Nicht aufrunden, um sicherer zu wirken; 100 % nur für vom Nutzer Bestätigtes.
+
+Die Bildnummern folgen der Leserichtung: 1 oben links, 2 oben rechts, 3 unten links, 4 unten rechts.
 
 ## 7. Bericht und Nachpflege
 
-Antworte dem Nutzer knapp: Lösungswort, die vier Bezüge, Sicherheit, offene Punkte.
+Antworte dem Nutzer mit Lösungswort samt Wahrscheinlichkeit, der Tabelle mit Herleitung und Wahrscheinlichkeit je Bild, und den offenen Punkten.
 
 Sobald der Nutzer eine Lösung bestätigt oder korrigiert, trage sie in `wissen/erfahrungen.md` ein
 (Abschnitt „Bestätigte Lösungen 2026“) und ergänze eine Lehre, falls der Fehler ein neues Muster zeigt.

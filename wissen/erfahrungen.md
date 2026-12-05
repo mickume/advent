@@ -31,6 +31,8 @@ Jeder Bildbezug wird als Kette notiert, die Ecken werden gezählt.
    entspricht nicht zuverlässig der Reihenfolge der Bilder (1.12.).
 7. **Verben und Geräusche mitdenken.** „Klirren“ verbindet Kälte, Gläser, Scherben und Technik (Klirrfaktor).
 8. **Auf den Bildausschnitt achten.** Gezeigt wird oft genau das Teil, das das Wort trägt (Kotflügel, nicht „Auto“).
+9. **Fremdsprachige Aufschriften übersetzen.** Ein englisches Wort auf dem Etikett kann das deutsche Lösungswort sein (Ginger Ale → Ingwer).
+10. **Prominente stehen für ihr Markenzeichen.** Bei bekannten Personen fragen, womit sie sprichwörtlich verbunden werden (Schuhbeck → Ingwer).
 
 ## Bestätigte Lösungen 2026
 
@@ -49,6 +51,14 @@ Status: Lösungswort bestätigt, Einzelbezüge sind unsere Herleitung.
 - Engelsfigur auf der Bühne → Engelsflügel (0)
 
 Status: Lösungswort und Bezüge bestätigt.
+
+### 3.12. – Ingwer (Hinweis: „(nur) zweimal um die Ecke“)
+- Alfons Schuhbeck → sein Markenzeichen-Gewürz → Ingwer (1)
+- dampfende Teetasse → Ingwertee (1)
+- Fever-Tree Ginger Ale → Ginger = Ingwer (1)
+- Curlerin im Kanada-Trikot → Canada Dry → Ginger Ale → Ingwer (2, unsicher)
+
+Status: Lösungswort bestätigt (blind gefunden), Einzelbezüge sind unsere Herleitung; das Curling-Bild ist offen.
 
 ### 4.12. – Armut (Hinweis: „nicht leicht“)
 - Trump am Mikrofon → geistige Armut (2, übertragener Sinn – bestätigt)
