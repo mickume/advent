@@ -2,7 +2,7 @@
 
 Hinweis des Tages: „8.12. - mittelschwer“
 Status: Vorschlag, noch nicht bestätigt. Nur ein Kandidat – die Schwelle „drei starke Bezüge“ ist nicht erreicht.
-Wahrscheinlichkeit Lösungswort: ca. 40 % (zweiter Kandidat „Meister“: ca. 20 %, „Schule“: ca. 10 %)
+Wahrscheinlichkeit Lösungswort: ca. 40 % (zweiter Kandidat „Meister“: ca. 15 %, dritter Kandidat „Nostalgie“: ca. 10–15 %, „Schule“: ca. 10 %)
 
 | Bild | Was zu sehen ist | Herleitung zum Lösungswort | Art | Ecken | Wahrscheinlichkeit |
 |---|---|---|---|---|---|
@@ -27,6 +27,7 @@ Alte (alt): Bild 1 – Alte Pinakothek München, Alte Meister (Rubenssaal); Bild
 ## Verworfene Kandidaten
 
 - Meister: Alte Meister (stark), Meister Eder (stark, 0 Ecken), Meisterklasse / Kapellmeister für das Musikbild (mittel) – aber für den Apfel fand sich kein Bezug; eine Apfelsorte mit „Meister“ im Namen ließ sich nicht belegen. Ernsthafter zweiter Kandidat, falls jemand den Apfel-Bezug findet.
+- Nostalgie (dritter Kandidat, Vorschlag des Nutzers, ca. 10–15 %): Substantiv und damit regelkonform. Bild 3 – Kultserie der 80er, Kindheitserinnerung, dazu das Spinnrad als nostalgisches Gerät (stark); Bild 4 – alte Sorten, „Äpfel wie früher“ (mittel); Bild 2 – Musik auf historischen Instrumenten (schwach bis mittel); Bild 1 – alte Gemälde im Museum (schwach). Erklärt als einziger Kandidat das Spinnrad im Ausschnitt. Dagegen: Nostalgie meint die Sehnsucht nach selbst erlebter Vergangenheit – Rubens und Barockmusik sind alt, nicht nostalgisch; bei Bild 1 und 2 steht „Alte“ wörtlich im Namen. Ein so abstrakter Begriff passt eher zu „nicht leicht“ als zu „mittelschwer“.
 - Schule: Hochschule (hmt), Baumschule, Rubens-Schule / flämische Schule, Eder als Handwerker „alter Schule“ – vier Bezüge, aber keiner zeigt das Wort im Bild.
 - Bank: Sitzbank im Museum, Klavierbank, Werkbank – drei sichtbare Bezüge, zum Apfel keiner.
 - Holz: Schreiner, Holzapfel, Holzblasinstrument – das Museum passt nur über Parkett oder Holztafeln.
