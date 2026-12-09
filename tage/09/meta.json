@@ -1,0 +1,41 @@
+{
+  "tag": 9,
+  "jahr": "2026",
+  "seite": "https://berggasse.de/advent26/109.html",
+  "hinweis": "9.12. - nicht wirklich schwer",
+  "fotoquellen": [
+    "santiagoways",
+    "jagd-schnitzerei-shop",
+    "herzogsägmühle",
+    "freepik"
+  ],
+  "fotoquellen_anmerkung": "Reihenfolge der Quellen entspricht nicht zuverlässig der Reihenfolge der Bilder.",
+  "bilder": [
+    {
+      "id": "a",
+      "position": "oben links",
+      "datei": "bild_a.jpg",
+      "url": "https://berggasse.de/advent26/a09.jpg"
+    },
+    {
+      "id": "b",
+      "position": "oben rechts",
+      "datei": "bild_b.jpg",
+      "url": "https://berggasse.de/advent26/b09.jpg"
+    },
+    {
+      "id": "c",
+      "position": "unten links",
+      "datei": "bild_c.jpg",
+      "url": "https://berggasse.de/advent26/c09.jpg"
+    },
+    {
+      "id": "d",
+      "position": "unten rechts",
+      "datei": "bild_d.jpg",
+      "url": "https://berggasse.de/advent26/d09.jpg"
+    }
+  ],
+  "uebersicht": "uebersicht.png",
+  "abgerufen": "2026-12-09T06:25:16+00:00"
+}

@@ -34,6 +34,16 @@ Jeder Bildbezug wird als Kette notiert, die Ecken werden gezählt.
 9. **Fremdsprachige Aufschriften übersetzen.** Ein englisches Wort auf dem Etikett kann das deutsche Lösungswort sein (Ginger Ale → Ingwer).
 10. **Prominente stehen für ihr Markenzeichen.** Bei bekannten Personen fragen, womit sie sprichwörtlich verbunden werden (Schuhbeck → Ingwer).
 
+11. **Die Adjektiv-Regel ist eine Tendenz, kein Ausschluss.** Die Anleitung sagt „in der Regel nicht vorgesehen“.
+    Steht ein Adjektiv in festen Namen oder Wendungen (Alte Pinakothek, Alte Musik, alte Sorte, alter Meister),
+    kann es das Lösungswort sein. Am 8.12. war „Alte/Alt“ richtig; wir hatten es wegen der Regel verworfen.
+    Ein solches Wort nicht ausschließen, sondern nur leicht abwerten.
+12. **Einen Kandidaten, der im Namen zweier Bilder wörtlich steht, nicht wegen eines Einzelfunds aufgeben.**
+    Am 8.12. verdrängte eine nicht prüfbare Apfelsorte („Gartenmeister Simon“ → Meister) den richtigen Kandidaten.
+    Ein seltener Sortenname, der sich am Foto nicht bestimmen lässt, ist höchstens ein mittlerer Bezug.
+13. **Drei sichtbare Gegenstände können Zufall sein.** Am 8.12. zeigten drei Bilder eine Bank (Sitz-, Klavier-,
+    Werkbank), gemeint war sie nicht. Sichtbarkeit ohne Bezug im vierten Bild reicht nicht.
+
 ## Bestätigte Lösungen 2026
 
 ### 1.12. – Klirren (Hinweis: „…und los geht's!“)
@@ -67,6 +77,14 @@ Status: Lösungswort bestätigt (blind gefunden), Einzelbezüge sind unsere Herl
 - Franziskaner Weissbier → Franziskaner, Bettelorden, Armutsgelübde (2)
 
 Status: Lösungswort und Trump-Bezug bestätigt, übrige Bezüge sind unsere Herleitung.
+
+### 8.12. – Alte / Alt (Hinweis: „mittelschwer“)
+- Rubenssaal der Alten Pinakothek → Alte Pinakothek, Alte Meister (0)
+- Barockensemble mit Cembalo, Theorbe, Blockflöte (hmt-leipzig) → Alte Musik (1)
+- Meister Eder mit Pumuckl → der alte Schreinermeister, „alter Meister“ (1–2)
+- Äpfel am Zweig → alte Apfelsorte (1)
+
+Status: Lösungswort bestätigt (Adjektiv!), Einzelbezüge sind unsere Herleitung.
 
 ## Stil des Rätselstellers laut Auflösung 2025
 
