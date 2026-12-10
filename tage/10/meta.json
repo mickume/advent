@@ -1,0 +1,41 @@
+{
+  "tag": 10,
+  "jahr": "2026",
+  "seite": "https://berggasse.de/advent26/110.html",
+  "hinweis": "10.12. - im Prinzip ganz leicht",
+  "fotoquellen": [
+    "Maroz-wikipedia",
+    "eigen",
+    "sunhikes",
+    "brandgeister"
+  ],
+  "fotoquellen_anmerkung": "Reihenfolge der Quellen entspricht nicht zuverlässig der Reihenfolge der Bilder.",
+  "bilder": [
+    {
+      "id": "a",
+      "position": "oben links",
+      "datei": "bild_a.jpg",
+      "url": "https://berggasse.de/advent26/a10.jpg"
+    },
+    {
+      "id": "b",
+      "position": "oben rechts",
+      "datei": "bild_b.jpg",
+      "url": "https://berggasse.de/advent26/b10.jpg"
+    },
+    {
+      "id": "c",
+      "position": "unten links",
+      "datei": "bild_c.jpg",
+      "url": "https://berggasse.de/advent26/c10.jpg"
+    },
+    {
+      "id": "d",
+      "position": "unten rechts",
+      "datei": "bild_d.jpg",
+      "url": "https://berggasse.de/advent26/d10.jpg"
+    }
+  ],
+  "uebersicht": "uebersicht.png",
+  "abgerufen": "2026-12-10T06:36:23+00:00"
+}
