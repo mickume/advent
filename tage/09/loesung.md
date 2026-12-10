@@ -1,8 +1,8 @@
-# 9.12.2026 – Pilger
+# 9.12.2026 – Pilgern / Wandern
 
 Hinweis des Tages: „9.12. - nicht wirklich schwer“
-Status: Vorschlag, noch nicht bestätigt.
-Wahrscheinlichkeit Lösungswort: ca. 80 % (zweiter Kandidat „Jakob“ / „Jakobsweg“: ca. 10 %)
+Status: Lösungswort vom Nutzer bestätigt (10.12.2026: „Pilgern“ oder „Wandern“ wurde akzeptiert). Vorgeschlagen hatten wir „Pilger“ (ca. 80 %). Die Einzelbezüge sind unsere Herleitung.
+Wahrscheinlichkeit Lösungswort: 100 % (bestätigt)
 
 | Bild | Was zu sehen ist | Herleitung zum Lösungswort | Art | Ecken | Wahrscheinlichkeit |
 |---|---|---|---|---|---|

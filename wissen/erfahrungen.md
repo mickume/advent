@@ -44,6 +44,11 @@ Jeder Bildbezug wird als Kette notiert, die Ecken werden gezählt.
 13. **Drei sichtbare Gegenstände können Zufall sein.** Am 8.12. zeigten drei Bilder eine Bank (Sitz-, Klavier-,
     Werkbank), gemeint war sie nicht. Sichtbarkeit ohne Bezug im vierten Bild reicht nicht.
 
+14. **Bei Themen-Rätseln die Tätigkeit als Lösungswort mitdenken.** Am 9.12. zeigten alle vier Bilder ein Thema
+    (Jakobsweg); akzeptiert wurde das Verb „Pilgern“ bzw. „Wandern“, unser Vorschlag war das Substantiv „Pilger“.
+    Wenn Komposita (Pilgerstab, Pilgerpass) und Thema zusammenfallen, Substantiv und Verb gemeinsam nennen.
+    Der Rätselsteller lässt bei solchen Tagen mehrere nahe Wörter gelten.
+
 ## Bestätigte Lösungen 2026
 
 ### 1.12. – Klirren (Hinweis: „…und los geht's!“)
@@ -85,6 +90,15 @@ Status: Lösungswort und Trump-Bezug bestätigt, übrige Bezüge sind unsere Her
 - Äpfel am Zweig → alte Apfelsorte (1)
 
 Status: Lösungswort bestätigt (Adjektiv!), Einzelbezüge sind unsere Herleitung.
+
+### 9.12. – Pilgern / Wandern (Hinweis: „nicht wirklich schwer“)
+- Frau mit Pilgerstab in Berglandschaft → Pilgerstab, Wanderstock (0)
+- Stempel im Pilgerpass → Pilgerpass, Pilgerstempel (0)
+- Weihrauchfass → Botafumeiro, Pilgermesse in Santiago (1–2)
+- Gasthaus Herzogsägmühle mit Wanderern → Einkehr am Jakobsweg, Pilgerherberge (1)
+
+Status: Lösungswort bestätigt („Pilgern“ oder „Wandern“ akzeptiert; vorgeschlagen hatten wir „Pilger“),
+Einzelbezüge sind unsere Herleitung.
 
 ## Stil des Rätselstellers laut Auflösung 2025
 
