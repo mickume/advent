@@ -163,6 +163,33 @@ Jede Lösungsdatei (Beispiel: [`tage/05/loesung.md`](tage/05/loesung.md)) enthä
 - einen abgabefertigen Text,
 - verworfene Kandidaten und offene Punkte.
 
+### Legende zur Bildtabelle
+
+**Art** – die Verknüpfungsart nach der Anleitung des Rätselstellers
+(ausführlich in [`wissen/anleitung.md`](wissen/anleitung.md)):
+
+| Art | Bedeutung | Beispiel |
+|---|---|---|
+| a | Das Wort ist als Gegenstand oder Tätigkeit direkt im Bild zu sehen | jemand schleift einen Stein → „Schleifen“ |
+| b | Das Wort ist Bestandteil der Bezeichnung dessen, was zu sehen ist | Autoreifen → „Reifen“ |
+| c | Das Gezeigte lässt sich durch das Lösungswort sinnvoll ergänzen | Fuß, Hand, Feuer, Wasser → „-ball“ |
+| d | Der Begriff ist leicht mit dem Bild in Verbindung zu bringen, ohne sichtbar zu sein | Golfplatz → „Ball“ |
+| e | Synonym, umgangssprachliche oder sprichwörtliche Bezeichnung | schwarzer Kittel → „Wildschwein“ (Schwarzkittel) |
+| f | Über die allgemeine Bezeichnung, eine Marke oder einen Spitznamen | Papiertaschentuch → „Tempo“ |
+| g | Über Gleichnis, Sprichwort oder Bibelzitat | Goldzahn → „Morgen“ (Morgenstund hat Gold im Mund) |
+
+**Ecken** – die Zahl der Gedankenschritte zwischen dem Gezeigten und dem Lösungswort
+(ausführlich in [`wissen/erfahrungen.md`](wissen/erfahrungen.md)):
+
+| Ecken | Bedeutung | Beispiel |
+|---|---|---|
+| 0 | Das Motiv enthält das Wort direkt | Flugzeug → Flügel |
+| 1 | Motiv → Kompositum oder naheliegende Assoziation | Zeugnis → Armutszeugnis |
+| 2 | Motiv → Zwischenbegriff oder Zuschreibung → feste Wendung | Trump → geistige Armut |
+
+Die Art beschreibt die Sorte der Verknüpfung, die Ecken ihre Länge. Je mehr Ecken, desto niedriger die
+Wahrscheinlichkeit für den Bezug; mehr als zwei Ecken bei einem Bild sind ein Warnsignal.
+
 ## Grenzen
 
 - **Die Wahrscheinlichkeiten sind nicht kalibriert.** Es sind Selbsteinschätzungen des Modells nach den im Skill
