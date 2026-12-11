@@ -100,6 +100,15 @@ Status: Lösungswort bestätigt (Adjektiv!), Einzelbezüge sind unsere Herleitun
 Status: Lösungswort bestätigt („Pilgern“ oder „Wandern“ akzeptiert; vorgeschlagen hatten wir „Pilger“),
 Einzelbezüge sind unsere Herleitung.
 
+### 10.12. – Sand (Hinweis: „im Prinzip ganz leicht“)
+- Alte Holzbank → Sandbank (1)
+- Dromedar in der Wüste → Wüstensand, Sandwüste (0)
+- Burg aus Buntsandstein → Sandstein (0)
+- Schnapsglas mit Ähre → Korn → Sandkorn (1)
+
+Status: Lösungswort bestätigt, Einzelbezüge sind unsere Herleitung. Muster: zwei Bilder zeigen das Wort direkt,
+zwei zeigen ein einzelnes Ding, das sich mit dem Wort zum Kompositum ergänzt (Art c).
+
 ## Stil des Rätselstellers laut Auflösung 2025
 
 Quelle: https://berggasse.de/advent25/Aufloesung2025.jpg
