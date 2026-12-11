@@ -1,8 +1,8 @@
 # 10.12.2026 – Sand
 
 Hinweis des Tages: „10.12. - im Prinzip ganz leicht“
-Status: Vorschlag, noch nicht bestätigt.
-Wahrscheinlichkeit Lösungswort: ca. 90 %
+Status: Lösungswort vom Nutzer bestätigt (11.12.2026); Einzelbezüge sind unsere Herleitung.
+Wahrscheinlichkeit Lösungswort: 100 %
 
 | Bild | Was zu sehen ist | Herleitung zum Lösungswort | Art | Ecken | Wahrscheinlichkeit |
 |---|---|---|---|---|---|
