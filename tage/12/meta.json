@@ -1,0 +1,41 @@
+{
+  "tag": 12,
+  "jahr": "2026",
+  "seite": "https://berggasse.de/advent26/112.html",
+  "hinweis": "12.12. - schwer...",
+  "fotoquellen": [
+    "deutschlandfunk",
+    "laut-de",
+    "wochenblatt-reporter",
+    "eigenes"
+  ],
+  "fotoquellen_anmerkung": "Reihenfolge der Quellen entspricht nicht zuverlässig der Reihenfolge der Bilder.",
+  "bilder": [
+    {
+      "id": "a",
+      "position": "oben links",
+      "datei": "bild_a.jpg",
+      "url": "https://berggasse.de/advent26/a12.jpg"
+    },
+    {
+      "id": "b",
+      "position": "oben rechts",
+      "datei": "bild_b.jpg",
+      "url": "https://berggasse.de/advent26/b12.jpg"
+    },
+    {
+      "id": "c",
+      "position": "unten links",
+      "datei": "bild_c.jpg",
+      "url": "https://berggasse.de/advent26/c12.jpg"
+    },
+    {
+      "id": "d",
+      "position": "unten rechts",
+      "datei": "bild_d.jpg",
+      "url": "https://berggasse.de/advent26/d12.jpg"
+    }
+  ],
+  "uebersicht": null,
+  "abgerufen": "2026-12-12T07:20:55+00:00"
+}
