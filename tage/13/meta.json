@@ -1,0 +1,41 @@
+{
+  "tag": 13,
+  "jahr": "2026",
+  "seite": "https://berggasse.de/advent26/113.html",
+  "hinweis": "13.12. - leicht",
+  "fotoquellen": [
+    "vecteezy",
+    "Thomas Maltby-flickr",
+    "erzgebirge-weihnachten.de",
+    "eigenes"
+  ],
+  "fotoquellen_anmerkung": "Reihenfolge der Quellen entspricht nicht zuverlässig der Reihenfolge der Bilder.",
+  "bilder": [
+    {
+      "id": "a",
+      "position": "oben links",
+      "datei": "bild_a.jpg",
+      "url": "https://berggasse.de/advent26/a13.jpg"
+    },
+    {
+      "id": "b",
+      "position": "oben rechts",
+      "datei": "bild_b.jpg",
+      "url": "https://berggasse.de/advent26/b13.jpg"
+    },
+    {
+      "id": "c",
+      "position": "unten links",
+      "datei": "bild_c.jpg",
+      "url": "https://berggasse.de/advent26/c13.jpg"
+    },
+    {
+      "id": "d",
+      "position": "unten rechts",
+      "datei": "bild_d.jpg",
+      "url": "https://berggasse.de/advent26/d13.jpg"
+    }
+  ],
+  "uebersicht": null,
+  "abgerufen": "2026-12-13T07:14:29+00:00"
+}
