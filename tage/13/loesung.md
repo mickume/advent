@@ -9,7 +9,7 @@ Wahrscheinlichkeit Lösungswort: ca. 92 %
 | 1 – oben links | Viele erzgebirgische Weihnachtspyramiden mit Flügelrädern und Kerzen | Pyramide dreht sich durch die Kerzenwärme (Drehpyramide, Drehteller) | a | 0–1 | 90 % |
 | 2 – oben rechts | Plattenspieler mit Schallplatte und Tonarm | Plattenteller dreht sich, Umdrehungen pro Minute | a | 0–1 | 90 % |
 | 3 – unten links | Tanzende Derwische in weißen, schwingenden Gewändern (Mevlevi, Sema-Zeremonie) | drehende Derwische, Drehtanz | b | 0 | 93 % |
-| 4 – unten rechts | Drehorgel auf einem Wagen vor beleuchtetem Christbaum, daneben ein Kind | Drehorgel, Kurbel drehen | b | 0 | 95 % |
+| 4 – unten rechts | Bemalter Kasten mit Kurbelrad auf einem Wagen vor beleuchtetem Christbaum, daneben ein Kind – sehr wahrscheinlich eine Drehorgel | Drehorgel, Kurbel drehen | b | 0 | 88 % |
 
 Die Prozentwerte je Bild sind Schätzungen dafür, dass der Rätselsteller genau diesen Bezug gemeint hat
 (bzw. ihn als sinnvoll anerkennt), unter der Annahme, dass das Lösungswort stimmt.
@@ -37,4 +37,5 @@ Bild 3 – drehende (tanzende) Derwische; Bild 4 – Drehorgel.
 
 ## Offene Punkte
 
+- Bild 4: Eine Pfeifenfront ist nicht zu sehen; die Drehorgel ist am Kasten mit Kurbelrad und Wagen erkannt. Wäre es ein anderes Kurbelgerät, bliebe „Kurbel drehen“ als Bezug.
 - Wortform: „Drehen“, „Drehung“ oder „Dreh-“ – am 9.12. ließ der Rätselsteller nahe Formen gelten; abgegeben wird das Verb.
