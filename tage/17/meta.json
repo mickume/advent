@@ -1,0 +1,41 @@
+{
+  "tag": 17,
+  "jahr": "2026",
+  "seite": "https://berggasse.de/advent26/117.html",
+  "hinweis": "17.12. - mittelschwer",
+  "fotoquellen": [
+    "t-online",
+    "eigenes",
+    "iaekb-flensburg",
+    "wikipedia"
+  ],
+  "fotoquellen_anmerkung": "Reihenfolge der Quellen entspricht nicht zuverlässig der Reihenfolge der Bilder.",
+  "bilder": [
+    {
+      "id": "a",
+      "position": "oben links",
+      "datei": "bild_a.jpg",
+      "url": "https://berggasse.de/advent26/a17.jpg"
+    },
+    {
+      "id": "b",
+      "position": "oben rechts",
+      "datei": "bild_b.jpg",
+      "url": "https://berggasse.de/advent26/b17.jpg"
+    },
+    {
+      "id": "c",
+      "position": "unten links",
+      "datei": "bild_c.jpg",
+      "url": "https://berggasse.de/advent26/c17.jpg"
+    },
+    {
+      "id": "d",
+      "position": "unten rechts",
+      "datei": "bild_d.jpg",
+      "url": "https://berggasse.de/advent26/d17.jpg"
+    }
+  ],
+  "uebersicht": null,
+  "abgerufen": "2026-12-18T12:31:12+00:00"
+}
