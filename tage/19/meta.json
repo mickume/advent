@@ -1,0 +1,41 @@
+{
+  "tag": 19,
+  "jahr": "2026",
+  "seite": "https://berggasse.de/advent26/119.html",
+  "hinweis": "19.12. - 3 x leicht, 1 x etwas schwerer",
+  "fotoquellen": [
+    "outfit4events",
+    "hoffmannlandmaschinen",
+    "dhf-magazin",
+    "eigenes"
+  ],
+  "fotoquellen_anmerkung": "Reihenfolge der Quellen entspricht nicht zuverlässig der Reihenfolge der Bilder.",
+  "bilder": [
+    {
+      "id": "a",
+      "position": "oben links",
+      "datei": "bild_a.jpg",
+      "url": "https://berggasse.de/advent26/a19.jpg"
+    },
+    {
+      "id": "b",
+      "position": "oben rechts",
+      "datei": "bild_b.jpg",
+      "url": "https://berggasse.de/advent26/b19.jpg"
+    },
+    {
+      "id": "c",
+      "position": "unten links",
+      "datei": "bild_c.jpg",
+      "url": "https://berggasse.de/advent26/c19.jpg"
+    },
+    {
+      "id": "d",
+      "position": "unten rechts",
+      "datei": "bild_d.jpg",
+      "url": "https://berggasse.de/advent26/d19.jpg"
+    }
+  ],
+  "uebersicht": null,
+  "abgerufen": "2026-12-19T10:22:25+00:00"
+}
