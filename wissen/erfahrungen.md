@@ -49,6 +49,12 @@ Jeder Bildbezug wird als Kette notiert, die Ecken werden gezählt.
     Wenn Komposita (Pilgerstab, Pilgerpass) und Thema zusammenfallen, Substantiv und Verb gemeinsam nennen.
     Der Rätselsteller lässt bei solchen Tagen mehrere nahe Wörter gelten.
 
+15. **Bei „schwer“ ist ein Wort, das zwei Bilder direkt zeigen, verdächtig.** Am 15.12. („schwer...“) zeigten
+    Regenbogen und Geige mit Bogen das Wort „Bogen“ direkt (Art a/b), das Yoga-Bild passte nur gequält dazu.
+    Bogen war falsch, ebenso die Nachbarn Spannung, Licht, Himmel, Farbe, Matte. Wenn die Hinweiszeile „schwer“
+    sagt, aber ein Kandidat zwei Bilder trivial erklärt und ein drittes nicht, ist das eher die gelegte Falle.
+    Dann gezielt nach einem Wort suchen, das das sperrige Bild stark erklärt (hier: die Übung „Bird Dog“).
+
 ## Bestätigte Lösungen 2026
 
 ### 1.12. – Klirren (Hinweis: „…und los geht's!“)
@@ -108,6 +114,10 @@ Einzelbezüge sind unsere Herleitung.
 
 Status: Lösungswort bestätigt, Einzelbezüge sind unsere Herleitung. Muster: zwei Bilder zeigen das Wort direkt,
 zwei zeigen ein einzelnes Ding, das sich mit dem Wort zum Kompositum ergänzt (Art c).
+
+### 15.12. – nicht „Bogen“ (Hinweis: „schwer...“)
+- Unser Vorschlag „Bogen“ war laut Nutzer falsch, ebenso die verworfenen Kandidaten Spannung, Licht, Himmel,
+  Farbe, Matte. Die richtige Lösung ist noch nicht bekannt; neuer Vorschlag: „Hund“ (siehe `tage/15/loesung.md`).
 
 ## Stil des Rätselstellers laut Auflösung 2025
 

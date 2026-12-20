@@ -1,45 +1,39 @@
-# 15.12.2026 – Bogen
+# 15.12.2026 – Hund
 
 Hinweis des Tages: „15.12. - schwer...“
-Status: Vorschlag, noch nicht bestätigt.
-Wahrscheinlichkeit Lösungswort: ca. 60 %
-Zweiter Kandidat: Spannung, ca. 10 %
+Status: Vorschlag, noch nicht bestätigt. Der erste Vorschlag „Bogen“ war laut Nutzer falsch, ebenso die damals
+verworfenen Kandidaten Spannung, Licht, Himmel, Farbe/Farbenspiel und Matte.
+Wahrscheinlichkeit Lösungswort: ca. 30 % (zweiter Kandidat: Wirbel, ca. 10 %)
 
 | Bild | Was zu sehen ist | Herleitung zum Lösungswort | Art | Ecken | Wahrscheinlichkeit |
 |---|---|---|---|---|---|
-| 1 – oben links | Frau auf der Yogamatte im Wohnzimmer, Balanceübung aus dem Vierfüßlerstand („Vogel-Hund“), Bein hoch gestreckt, Rücken durchgebogen | Yoga → die Haltung „Bogen“ (Dhanurasana) gehört zu den Grundhaltungen; der Körper bildet mit dem hohen Bein einen Bogen (Hohlkreuz). Kein fester Begriff für genau diese Übung gefunden | d | 1–2 | 45 % |
-| 2 – oben rechts | Polarlicht in Grün und Pink über einem verschneiten Berg | Polarlichter treten als „Bögen“ auf (ruhiger Bogen, strahliger Bogen – WMO-Formenkatalog); Lichtbogen | d | 1 | 70 % |
-| 3 – unten links | Regenbogen über einer Siedlung (eigenes Foto des Rätselstellers), nur ein Schenkel des Bogens | Regenbogen | b | 0 | 95 % |
-| 4 – unten rechts | Angelo Branduardi mit Geige, den Bogen hoch über den Kopf erhoben | Geigenbogen | a | 0 | 93 % |
-
-Die Prozentwerte je Bild sind Schätzungen dafür, dass der Rätselsteller genau diesen Bezug gemeint hat
-(bzw. ihn als sinnvoll anerkennt), unter der Annahme, dass das Lösungswort stimmt.
+| 1 – oben links | Frau auf der Yogamatte im Wohnzimmer, Vierfüßlerstand mit diagonal gestrecktem Bein (und Arm) | Die Übung heißt „Bird Dog“, deutsch „Vogel-Hund“; dazu die bekannteste Yoga-Haltung „herabschauender Hund“ | b | 1 | 80 % |
+| 2 – oben rechts | Polarlicht in Grün und Rosa über einem verschneiten Berg (nordiclodges) | Polar → Polarhund (Husky, Schlittenhund); Hundeschlittenfahrt unter dem Nordlicht ist ein Standardangebot nordischer Lodges | c/d | 1–2 | 45 % |
+| 3 – unten links | Regenbogen über einer Siedlung (eigenes Foto) | Regenbogenbrücke: Von gestorbenen Hunden (Haustieren) sagt man, sie seien „über die Regenbogenbrücke gegangen“ | d | 2 | 55 % |
+| 4 – unten rechts | Angelo Branduardi mit Geige, Bogen über dem Kopf | Sein bekanntestes Lied „Alla fiera dell'est“: Kettenlied mit Maus, Katze, **Hund** („e venne il cane, che morse il gatto“), Stock, Feuer, Wasser … | d | 2 | 45 % |
 
 ## Wie das Lösungswort gefunden wurde
+Nach der Korrektur („Bogen“ falsch) haben wir das Yoga-Bild zum Ausgangspunkt gemacht, weil es mit „Bogen“ nie passte.
+Die Übung heißt im Englischen und in deutschen Fitnessartikeln „Bird Dog“ bzw. „Vogel-Hund“. Damit war „Hund“
+der Kandidat. Regenbogenbrücke und Branduardis Kettenlied haben ihn bestätigt. Ein zweiter, unabhängiger
+Brainstorm-Agent kam ohne Vorgabe ebenfalls auf „Hund“ als besten Kandidaten.
 
-Regenbogen und Geigenbogen liefern den Kandidaten direkt. Bei Branduardi ist der Bogen über dem Kopf das
-beherrschende Element des Bildes, beim Regenbogen zeigt der Ausschnitt nur den Bogen selbst. Das Polarlicht
-passt über die Fachsprache: „ruhiger Bogen“ und „strahliger Bogen“ sind Grundformen im Polarlicht-Katalog der WMO.
-Das Bild selbst zeigt allerdings eher Vorhänge und Bänder als einen sauberen Bogen.
-
-Das Yoga-Bild ist mit „Bogen“ nicht sicher erklärt. Das passt zum Hinweis „schwer…“, kann aber auch heißen,
-dass ein anderes Wort gemeint ist.
+Das Ergebnis ist schwach. Drei der vier Bezüge brauchen zwei Ecken, und beim Polarlicht ist der Hund nicht zu sehen.
+Zum Hinweis „schwer...“ passt das, beweisen lässt es sich nicht.
 
 ## Abgabetext
-Bogen: Bild 1 – Yoga: Bogen-Haltung (Dhanurasana), Körper im Bogen/Hohlkreuz bei der Balanceübung; Bild 2 – Polarlicht als Lichtbogen („ruhiger/strahliger Bogen“); Bild 3 – Regenbogen; Bild 4 – Angelo Branduardi mit Geigenbogen
+Hund: Bild 1 – Fitness-/Yogaübung „Bird Dog“ (Vogel-Hund), vgl. „herabschauender Hund“; Bild 2 – Polarlicht → Polarhund/Schlittenhunde im hohen Norden; Bild 3 – Regenbogenbrücke, über die verstorbene Hunde gehen; Bild 4 – Branduardi, „Alla fiera dell'est“: „e venne il cane …“
 
 ## Verworfene Kandidaten
-- Spannung: Körperspannung (Yoga), Bogen spannen (Geige), Regenbogen „überspannt“ den Himmel; beim Polarlicht nur
-  konstruiert (geladene Teilchen). Erklärt Bild 1 besser, die übrigen schlechter als „Bogen“.
-- Licht (Nordlicht, Lichtbrechung, Bühnenlicht): Lösungswort von 2025, und das Yoga-Bild bleibt offen.
-- Himmel (Polarlicht, Regenbogen, „Der Himmel hängt voller Geigen“): Yoga ohne Bezug.
-- Farbe / Farbenspiel: nur Polarlicht und Regenbogen.
-- Matte (Yogamatte, „Matte“ für Branduardis Lockenmähne): Polarlicht und Regenbogen ohne Bezug.
+- Bogen, Spannung, Licht, Himmel, Farbe/Farbenspiel, Matte: laut Nutzer falsch.
+- Wirbel (ca. 10 %): Geige mit Stimmwirbeln, dazu Branduardis Haarwirbel; die Bird-Dog-Übung trainiert die Wirbelsäule; Polar → Polarwirbel. Für den Regenbogen gibt es keinen Bezug.
+- Aura: steckt in „Aurora“ (Polarlicht), dazu Esoterik beim Yoga und Aurafarben wie beim Regenbogen; Branduardi nur über seine Bühnenaura.
+- Sonne: Sonnenwind beim Polarlicht, Sonne im Rücken beim Regenbogen, Branduardis Franziskus-Album mit dem Sonnengesang; der Sonnengruß ist aber nicht die gezeigte Übung.
+- Brücke: Regenbogenbrücke ist stark, Bifröst wird teils als Polarlicht gedeutet; die Yoga-Brücke ist nicht gezeigt, und der Geigensteg (englisch „bridge“) überzeugt nicht.
+- Tanz (tanzende Polarlichter, Branduardis „Ballo in fa diesis minore“): beim Yoga und Regenbogen kein Bezug.
 
 ## Offene Punkte
-- Bild 1 ist der schwache Punkt. Gezeigt ist der „Vogel-Hund“ bzw. die Tiger-Pose, nicht die Bogen-Haltung.
-  Ein Mensch, der Yoga macht, kennt vielleicht einen deutschen Namen für die Übung oder eine Variante mit „Bogen“
-  (etwa „halber Bogen im Vierfüßlerstand“), die ich nicht belegen konnte.
-- Fotoquelle zum Yoga-Bild (wohl independent.uk) nicht gefunden; der Artikel könnte den Bezug klären.
-- Bild 4: Branduardi ist am Aussehen erkannt, nicht über die Bildquelle bestätigt (vermutlich strettoweb).
-  Für „Geigenbogen“ spielt das keine Rolle; ob sein Name einen eigenen Bezug tragen soll, ist offen.
+- Die Lösung ist nur ein Kandidat. Abgabefrist für Tag 15 ist der 21.12., 12:00 Uhr.
+- Bild 2 (Polarlicht) ist für „Hund“ am schwächsten. Ob nordiclodges selbst Huskytouren zeigt, ist nicht geprüft.
+- Bild 4: Der Bezug setzt voraus, dass man das Lied kennt. Der Liedtext stammt aus unserem Wissen und ist nicht nachgeschlagen.
+- Weiß ein Mensch einen deutschen Namen für Branduardi, ein Lied oder einen Beinamen, der ein Tier oder einen anderen Begriff enthält, sollte die Lösung daran neu gemessen werden.
