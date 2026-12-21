@@ -1,0 +1,41 @@
+{
+  "tag": 21,
+  "jahr": "2026",
+  "seite": "https://berggasse.de/advent26/121.html",
+  "hinweis": "21.12. - nicht wirklich schwer",
+  "fotoquellen": [
+    "lenafrommadison",
+    "bremenzwei",
+    "pexels",
+    "dailybulletin"
+  ],
+  "fotoquellen_anmerkung": "Reihenfolge der Quellen entspricht nicht zuverlässig der Reihenfolge der Bilder.",
+  "bilder": [
+    {
+      "id": "a",
+      "position": "oben links",
+      "datei": "bild_a.jpg",
+      "url": "https://berggasse.de/advent26/a21.jpg"
+    },
+    {
+      "id": "b",
+      "position": "oben rechts",
+      "datei": "bild_b.jpg",
+      "url": "https://berggasse.de/advent26/b21.jpg"
+    },
+    {
+      "id": "c",
+      "position": "unten links",
+      "datei": "bild_c.jpg",
+      "url": "https://berggasse.de/advent26/c21.jpg"
+    },
+    {
+      "id": "d",
+      "position": "unten rechts",
+      "datei": "bild_d.jpg",
+      "url": "https://berggasse.de/advent26/d21.jpg"
+    }
+  ],
+  "uebersicht": null,
+  "abgerufen": "2026-12-21T09:36:12+00:00"
+}
