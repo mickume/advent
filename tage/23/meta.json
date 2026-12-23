@@ -1,0 +1,41 @@
+{
+  "tag": 23,
+  "jahr": "2026",
+  "seite": "https://berggasse.de/advent26/123.html",
+  "hinweis": "23.12. - sehr schwer...",
+  "fotoquellen": [
+    "imdb",
+    "yourspecialtrip",
+    "ladepeche",
+    "deutschland-feiert"
+  ],
+  "fotoquellen_anmerkung": "Reihenfolge der Quellen entspricht nicht zuverlässig der Reihenfolge der Bilder.",
+  "bilder": [
+    {
+      "id": "a",
+      "position": "oben links",
+      "datei": "bild_a.jpg",
+      "url": "https://berggasse.de/advent26/a23.jpg"
+    },
+    {
+      "id": "b",
+      "position": "oben rechts",
+      "datei": "bild_b.jpg",
+      "url": "https://berggasse.de/advent26/b23.jpg"
+    },
+    {
+      "id": "c",
+      "position": "unten links",
+      "datei": "bild_c.jpg",
+      "url": "https://berggasse.de/advent26/c23.jpg"
+    },
+    {
+      "id": "d",
+      "position": "unten rechts",
+      "datei": "bild_d.jpg",
+      "url": "https://berggasse.de/advent26/d23.jpg"
+    }
+  ],
+  "uebersicht": null,
+  "abgerufen": "2026-12-23T11:26:24+00:00"
+}
