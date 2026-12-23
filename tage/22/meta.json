@@ -1,0 +1,41 @@
+{
+  "tag": 22,
+  "jahr": "2026",
+  "seite": "https://berggasse.de/advent26/122.html",
+  "hinweis": "22.12. - 3 x leicht, 1 x schwer",
+  "fotoquellen": [
+    "imdb",
+    "tvspielfilm",
+    "bild der frau",
+    "mutualart"
+  ],
+  "fotoquellen_anmerkung": "Reihenfolge der Quellen entspricht nicht zuverlässig der Reihenfolge der Bilder.",
+  "bilder": [
+    {
+      "id": "a",
+      "position": "oben links",
+      "datei": "bild_a.jpg",
+      "url": "https://berggasse.de/advent26/a22.jpg"
+    },
+    {
+      "id": "b",
+      "position": "oben rechts",
+      "datei": "bild_b.jpg",
+      "url": "https://berggasse.de/advent26/b22.jpg"
+    },
+    {
+      "id": "c",
+      "position": "unten links",
+      "datei": "bild_c.jpg",
+      "url": "https://berggasse.de/advent26/c22.jpg"
+    },
+    {
+      "id": "d",
+      "position": "unten rechts",
+      "datei": "bild_d.jpg",
+      "url": "https://berggasse.de/advent26/d22.jpg"
+    }
+  ],
+  "uebersicht": null,
+  "abgerufen": "2026-12-23T11:21:58+00:00"
+}
