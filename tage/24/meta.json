@@ -1,0 +1,41 @@
+{
+  "tag": 24,
+  "jahr": "2026",
+  "seite": "https://berggasse.de/advent26/124.html",
+  "hinweis": "24.12. - eher leicht - und wie immer am 24. mit einem besonderen Lösungsbegriff!",
+  "fotoquellen": [
+    "myartprints",
+    "stayhappening",
+    "ardmediathek",
+    "br"
+  ],
+  "fotoquellen_anmerkung": "Reihenfolge der Quellen entspricht nicht zuverlässig der Reihenfolge der Bilder.",
+  "bilder": [
+    {
+      "id": "a",
+      "position": "oben links",
+      "datei": "bild_a.jpg",
+      "url": "https://berggasse.de/advent26/a24.jpg"
+    },
+    {
+      "id": "b",
+      "position": "oben rechts",
+      "datei": "bild_b.jpg",
+      "url": "https://berggasse.de/advent26/b24.jpg"
+    },
+    {
+      "id": "c",
+      "position": "unten links",
+      "datei": "bild_c.jpg",
+      "url": "https://berggasse.de/advent26/c24.jpg"
+    },
+    {
+      "id": "d",
+      "position": "unten rechts",
+      "datei": "bild_d.jpg",
+      "url": "https://berggasse.de/advent26/d24.jpg"
+    }
+  ],
+  "uebersicht": null,
+  "abgerufen": "2026-12-24T07:33:52+00:00"
+}
